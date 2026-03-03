@@ -88,7 +88,7 @@
     "fakegato-history": "^0.5.2",
     "geo-tz": "^4.0.1",
     "moment-timezone": "^0.5.21",
-    "underscore": "1.8.3",
+    "underscore": "1.13.8",
     "openweather-apis": "^4.0.0",
     "request": "^2.88.0"
   }
